@@ -1,4 +1,5 @@
 Using Vanity on your site? Let us know.
 
 * "Apartly":http://apartly.com — I check the dashboard twice a day for metrics we just can't get anywhere else.
-* "AppStoreHQ":http://www.appstorehq.com -- We're testing things like 'what buy button increases the total number of purchases' of iPhone apps.
+* "AppStoreHQ":http://www.appstorehq.com — We're testing things like 'what buy button increases the total number of purchases' of iPhone apps.
+* "LearnHub":http://learnhub.com + "JumboTests":http://jumbotests.com — We're a/b testing headlines, content and notices on landing pages and key forms. We have a cron job updating the results every hour.
