@@ -1,6 +1,6 @@
 Using Vanity on your site? Let us know.
 
 * "Apartly":http://apartly.com — I check the dashboard twice a day for metrics we just can't get anywhere else.
-* "AppStoreHQ":http://www.appstorehq.com — We're testing things like 'what buy button increases the total number of purchases' of iPhone apps.
+* "AppStoreHQ":http://www.appstorehq.com — We're testing things like 'what buy button increases the total number of purchases' of iPhone apps. Here's an example "case study":http://www.iseff.com/post/287919069/using-vanity-for-rails-a-b-testing
 * "LearnHub":http://learnhub.com + "JumboTests":http://jumbotests.com — We're a/b testing headlines, content and notices on landing pages and key forms. We have a cron job updating the results every hour.
 * "Recruitly":http://recruitly.com — A/B testing the sales funnel, monitoring sales metrics, and gleaning feature usage patterns from existing customers.
