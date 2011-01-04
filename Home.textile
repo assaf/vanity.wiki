@@ -9,7 +9,6 @@ eg. in your experiment:
          alternatives ".form.two.foo", "form.two.bar", ".form.two.baz"  # <= different i18n keys in your locale file
          metrics :record_conversion
      end
-end
 ```
 
 Then, in your view:
