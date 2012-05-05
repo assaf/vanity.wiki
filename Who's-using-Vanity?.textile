@@ -6,3 +6,4 @@ Using Vanity on your site? Let us know.
 * "Recruitly":http://recruitly.com — A/B testing the sales funnel, monitoring sales metrics, and gleaning feature usage patterns from existing customers.
 * "PocketSmith":http://www.pocketsmith.com — A/B testing order of plans on signup page, adjustment of in-app conversion elements, Activation / Retention metrics.
 * "Animoto":http://animoto.com - sitewide A/B testing on various metrics
+* "Grow":http://grow.fm — A/B Testing landing pages
