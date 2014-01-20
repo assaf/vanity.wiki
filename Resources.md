@@ -4,3 +4,10 @@
 * "Effective A/B Testing":http://elem.com/~btilly/effective-ab-testing/
 * "Customer Development Methodology":http://www.slideshare.net/venturehacks/customer-development-methodology-presentation Steve Blank's presentation on Customer Development
 * "Lean startup tools for Rails apps":http://www.subelsky.com/2009/11/lean-startup-tools-for-rails-apps.html
+
+## Blog Posts
+
+* http://blog.apartmentlist.com/vanity-ab-testing/
+* http://www.iseff.com/post/287919069/using-vanity-for-rails-a-b-testing
+* http://viget.com/extend/user-goal-tracking-in-rails-with-vanity-and-google-analytics
+* http://josephsofaer.tumblr.com/post/13230028978/a-b-testing-emails-with-vanity
