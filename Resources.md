@@ -4,6 +4,7 @@
 * [Effective A/B Testing](http://elem.com/~btilly/effective-ab-testing/)
 * [Customer Development Methodology](http://www.slideshare.net/venturehacks/customer-development-methodology-presentation Steve Blank's presentation on Customer Development)
 * [Lean startup tools for Rails apps](http://www.subelsky.com/2009/11/lean-startup-tools-for-rails-apps.html)
+* [The what and why of product experimentation at Twitter](https://blog.twitter.com/2015/the-what-and-why-of-product-experimentation-at-twitter-0)
 
 ## Blog Posts
 
